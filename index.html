@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f6f8"><title>Chat Input UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero"><h1>CHAT INPUT UI UPGRADE</h1><p>HTML | CSS</p></header>
+
+  <section class="demo-section">
+    <h2>BASIC CHAT INPUT UI</h2>
+    <div class="basic-shell">
+      <button class="icon-btn basic-emoji" type="button" aria-label="Choose emoji" data-emoji="basic">☺</button>
+      <span class="divider"></span>
+      <input class="message-input" id="basicMessage" type="text" placeholder="Type a message..." aria-label="Basic message">
+      <input type="file" id="basicFile" hidden>
+      <button class="icon-btn attach" type="button" aria-label="Attach file" data-file="basicFile">⌁</button>
+      <button class="send-btn" type="button" aria-label="Send basic message" data-send="basicMessage">➤</button>
+    </div>
+    <div class="emoji-popover" id="basicEmojiPicker" hidden>😀 😍 😂 👍 ❤️ 🎉</div>
+    <div class="chat-feedback" id="basicFeedback" aria-live="polite"></div>
+  </section>
+
+  <section class="demo-section premium-section">
+    <h2>PREMIUM CHAT INPUT UI</h2>
+    <div class="premium-shell">
+      <div class="premium-composer">
+        <button class="icon-btn plus-btn" type="button" aria-label="More options" id="moreButton">+</button>
+        <span class="divider"></span>
+        <textarea class="message-input premium-message" id="premiumMessage" rows="1" placeholder="Type a message..." aria-label="Premium message"></textarea>
+        <div class="premium-actions">
+          <input type="file" id="premiumFile" hidden>
+          <input type="file" id="cameraFile" accept="image/*" capture="environment" hidden>
+          <button class="icon-btn" type="button" aria-label="Take photo" id="cameraButton"><svg viewBox="0 0 24 24"><path d="M4 7h3l1.5-2h7L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.5"/></svg></button>
+          <button class="icon-btn" type="button" aria-label="Attach file" data-file="premiumFile"><svg viewBox="0 0 24 24"><path d="m8 12.5 6.7-6.7a3.2 3.2 0 0 1 4.5 4.5l-8.7 8.7a5 5 0 0 1-7.1-7.1l8.1-8.1"/></svg></button>
+          <button class="icon-btn premium-emoji" type="button" aria-label="Choose emoji" data-emoji="premium">☺</button>
+          <button class="send-btn premium-send" type="button" aria-label="Send premium message" data-send="premiumMessage">➤</button>
+        </div>
+      </div>
+      <button class="voice-btn" type="button" id="voiceButton" aria-label="Start voice recording"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8"/></svg></button>
+    </div>
+    <div class="emoji-popover" id="premiumEmojiPicker" hidden>😀 😍 😂 👍 ❤️ 🎉</div>
+    <div class="chat-feedback" id="premiumFeedback" aria-live="polite"></div>
+    <div class="chat-feedback" id="voiceFeedback" aria-live="polite"></div>
+  </section>
+
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
